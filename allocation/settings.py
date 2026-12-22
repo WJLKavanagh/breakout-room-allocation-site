@@ -129,4 +129,5 @@ MEDIA_URL = '/media/'
 CORS_ORIGIN_ALLOW_ALL = False
 CORS_ALLOWED_ORIGINS = (
   'https://ne6toto.github.io',
+  'http://localhost:4200',
 )
